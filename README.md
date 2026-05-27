@@ -49,32 +49,40 @@ Display all edge-detected images for comparison.
 
 ## Developed By
 
-- **Name:** ____________________________  
-- **Register No:** ______________________  
+- **Name:** VENKATA MOHAN N
+- **Register No:** 212224230298
+```
 
+import cv2
+import numpy as np
+import matplotlib.pyplot as plt
+image = cv2.imread('mk.png')  # Replace with your image path
+gray_image = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
+
+
+# Original Image
+plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))
+plt.title('Original Image')
+plt.axis('off')
+
+
+canny_edges = cv2.Canny(gray_image, 50, 150)
+plt.imshow(canny_edges, cmap='gray')
+plt.title('Canny Edge Detection')
+plt.axis('off')  
+
+```
 ---
 
 ## Output
 
-###  Sobel Edge Detector
-- Detects edges in horizontal and vertical directions  
-- Produces gradient-based edge map  
 
-###  Prewitt Edge Detector
-- Similar to Sobel but simpler kernel  
-- Detects directional edges  
-
-###  Roberts Edge Detector
-- Detects edges using diagonal gradients  
-- Sensitive to noise  
-
-###  Laplacian Edge Detector
-- Detects edges using second-order derivatives  
-- Highlights rapid intensity changes  
 
 ###  Canny Edge Detector
 - Multi-stage edge detection  
 - Produces clean and thin edges  
+<img width="432" height="461" alt="image" src="https://github.com/user-attachments/assets/9b254fc3-1088-4846-ad48-076eedd77e98" />
+<img width="450" height="549" alt="image" src="https://github.com/user-attachments/assets/43637009-5505-450a-bdc7-dfd9de29f93e" />
 
 ---
 
